@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components/sidebar.css">
+    <link rel="stylesheet" href="css/components/header.css">
 </head>
 <body>
 
@@ -88,8 +89,41 @@
         <div class="main-wrapper">
 
             <header class="dashboard-header">
-                <h1>داشبورد</h1>
-            </header>
+
+                <div class="header-title">
+                    <h1>داشبورد</h1>
+                </div>
+
+                <div class="header-actions">
+
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="search" placeholder="جستجو..." aria-label="جستجو">
+                    </div>
+
+                    <button class="notification-button" type="button" aria-label="اعلان‌ها">
+                        <i data-lucide="bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="header-divider"></div>
+
+                    <button class="user-profile" type="button">
+                        <div class="user-avatar">
+                            <i data-lucide="user-round"></i>
+                        </div>
+
+                        <div class="user-info">
+                            <span class="user-name">مبینا دلدار</span>
+                            <span class="user-role">مدیر پروژه</span>
+                        </div>
+
+                        <i data-lucide="chevron-down"></i>
+                    </button>
+
+                </div>
+
+            </header>   
 
             <main class="dashboard-content">
                 <!-- Dashboard components -->

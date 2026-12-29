@@ -1,0 +1,122 @@
+.dashboard-header {
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.header-title h1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f5f7fa;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+.search-box input {
+    width: 180px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: var(--color-text);
+}
+
+.search-box:focus-within {
+    border-color: var(--color-secondary);
+}
+
+.search-box svg {
+    width: 18px;
+    height: 18px;
+    color: #8492a6;
+}
+
+.notification-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background-color: transparent;
+    color: var(--color-text);
+    transition: background-color 0.2s;
+}
+
+.notification-button:hover {
+    background-color: #f0f3f7;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 7px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    background-color: #ef4444;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+}
+
+.header-divider {
+    width: 1px;
+    height: 35px;
+    background-color: var(--color-border);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    color: var(--color-text);
+}
+
+.user-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e3f2f1;
+    color: var(--color-secondary);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: right;
+}
+
+.user-name {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.user-role {
+    font-size: 11px;
+    color: #8492a6;
+}
+
+.user-profile > svg {
+    width: 15px;
+    height: 15px;
+    color: #8492a6;
+}
