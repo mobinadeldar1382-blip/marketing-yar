@@ -8,15 +8,81 @@
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components/sidebar.css">
 </head>
 <body>
 
     <div class="dashboard-layout">
 
         <aside class="sidebar">
+
             <div class="sidebar-brand">
-                مارکتینگ یار
+                <span class="brand-icon">M</span>
+                <span>مارکتینگ یار</span>
             </div>
+
+            <nav class="sidebar-nav" aria-label="منوی اصلی">
+                <ul class="nav-list">
+
+                    <li>
+                        <a href="index.html" class="nav-link active" aria-current="page">
+                            <i data-lucide="layout-dashboard"></i>
+                            <span>داشبورد</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="search"></i>
+                            <span>سئو</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                            <span>آنالیتیکس</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="megaphone"></i>
+                            <span>کمپین‌های تبلیغاتی</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="share-2"></i>
+                            <span>شبکه‌های اجتماعی</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="file-bar-chart"></i>
+                            <span>گزارش‌ها</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="plug"></i>
+                            <span>اتصالات</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="nav-link">
+                            <i data-lucide="settings"></i>
+                            <span>تنظیمات</span>
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
         </aside>
 
         <div class="main-wrapper">
@@ -32,7 +98,7 @@
         </div>
 
     </div>
-
+    <script src="https://unpkg.com/lucide@latest" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
